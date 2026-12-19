@@ -24,6 +24,6 @@ padding: 20px;
 .block a{
 display:block;
 }
-.none a, .try{
+.none, .try{
 display:none;
 }
